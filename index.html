@@ -188,10 +188,12 @@
       </div>
       <div class="footer-newsletter">
         <p class="newsletter-label">Novinky do schránky</p>
-        <form name="newsletter" method="POST" data-netlify="true" class="newsletter-form">
+        <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="newsletter-form">
+          <p hidden><label>Nevyplňujte: <input name="bot-field"></label></p>
           <input type="email" name="email" placeholder="váš@email.cz" required aria-label="Emailová adresa pro odběr novinek">
           <button type="submit" class="btn btn-primary btn-sm"><i class="fas fa-paper-plane"></i> Odebírat</button>
         </form>
+        <p class="newsletter-note" style="margin:.5rem 0 0;font-size:.75rem">E-mail použijeme jen k&nbsp;zasílání novinek. Odhlásit se můžete kdykoli odpovědí na e-mail.</p>
       </div>
       <p class="footer-copy">&copy; 2026 Kudla z Brna</p>
     </div>
