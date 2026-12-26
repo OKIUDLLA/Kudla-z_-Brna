@@ -8,6 +8,7 @@
     minifyJS = true
     removeComments = true
     collapseWhitespace = true
+    collapseInlineTagWhitespace = false
     sortAttributes = true
     sortClassName = true
 
